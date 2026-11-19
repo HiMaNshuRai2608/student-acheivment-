@@ -1,0 +1,270 @@
+{
+  "algorithm": "Logistic Regression",
+  "trained_at": "2026-11-09 20:44:24",
+  "evaluation": "Stratified 5-fold cross-validation",
+  "total_samples": 209,
+  "dataset_samples": 209,
+  "verified_samples": 0,
+  "class_counts": {
+    "Hackathon": 19,
+    "Competition": 19,
+    "Research Publication": 19,
+    "Patent": 19,
+    "Certification": 19,
+    "Internship": 19,
+    "Project": 19,
+    "Sports": 19,
+    "Leadership": 19,
+    "Extracurricular": 19,
+    "Other": 19
+  },
+  "categories": [
+    "Hackathon",
+    "Competition",
+    "Research Publication",
+    "Patent",
+    "Certification",
+    "Internship",
+    "Project",
+    "Sports",
+    "Leadership",
+    "Extracurricular",
+    "Other"
+  ],
+  "algorithms": {
+    "Logistic Regression": {
+      "accuracy": 82.32,
+      "accuracy_std": 6.08,
+      "f1_macro": 80.89,
+      "precision_macro": 83.31,
+      "recall_macro": 82.58
+    },
+    "Linear SVM": {
+      "accuracy": 82.31,
+      "accuracy_std": 5.09,
+      "f1_macro": 80.67,
+      "precision_macro": 82.98,
+      "recall_macro": 82.58
+    },
+    "Naive Bayes": {
+      "accuracy": 78.48,
+      "accuracy_std": 4.21,
+      "f1_macro": 76.92,
+      "precision_macro": 80.24,
+      "recall_macro": 78.79
+    }
+  },
+  "confusion_matrix": [
+    [
+      18,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      8,
+      0,
+      0,
+      1,
+      0,
+      0,
+      4,
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      0,
+      19,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      19,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      18,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      17,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      9,
+      2
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      15
+    ]
+  ],
+  "per_class": {
+    "Hackathon": {
+      "precision": 90.0,
+      "recall": 94.7,
+      "f1": 92.3,
+      "support": 19
+    },
+    "Competition": {
+      "precision": 50.0,
+      "recall": 42.1,
+      "f1": 45.7,
+      "support": 19
+    },
+    "Research Publication": {
+      "precision": 90.5,
+      "recall": 100.0,
+      "f1": 95.0,
+      "support": 19
+    },
+    "Patent": {
+      "precision": 95.0,
+      "recall": 100.0,
+      "f1": 97.4,
+      "support": 19
+    },
+    "Certification": {
+      "precision": 75.0,
+      "recall": 94.7,
+      "f1": 83.7,
+      "support": 19
+    },
+    "Internship": {
+      "precision": 94.1,
+      "recall": 84.2,
+      "f1": 88.9,
+      "support": 19
+    },
+    "Project": {
+      "precision": 100.0,
+      "recall": 78.9,
+      "f1": 88.2,
+      "support": 19
+    },
+    "Sports": {
+      "precision": 70.8,
+      "recall": 89.5,
+      "f1": 79.1,
+      "support": 19
+    },
+    "Leadership": {
+      "precision": 85.7,
+      "recall": 94.7,
+      "f1": 90.0,
+      "support": 19
+    },
+    "Extracurricular": {
+      "precision": 69.2,
+      "recall": 47.4,
+      "f1": 56.2,
+      "support": 19
+    },
+    "Other": {
+      "precision": 83.3,
+      "recall": 78.9,
+      "f1": 81.1,
+      "support": 19
+    }
+  }
+}

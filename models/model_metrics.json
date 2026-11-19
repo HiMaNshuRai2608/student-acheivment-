@@ -1,0 +1,9 @@
+{
+  "algorithm": "Logistic Regression",
+  "accuracy": 0.8232,
+  "f1_macro": 0.8089,
+  "precision_macro": 0.8331,
+  "recall_macro": 0.8258,
+  "sample_count": 209,
+  "trained_at": "2026-11-09 20:44:24"
+}
